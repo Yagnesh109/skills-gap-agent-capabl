@@ -1,0 +1,18 @@
+Aarav Sharma
+aarav.sharma@example.com | +91 90000 11111 | Pune, Maharashtra
+
+PROFESSIONAL SUMMARY
+Computer Science graduate seeking an entry-level Python backend development role. Strong foundation in Python, SQL and REST API development, with project experience using Django and Git.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, 2026
+
+TECHNICAL SKILLS
+Python, SQL, Django, REST API, Git, HTML, CSS, JavaScript
+
+PROJECTS
+• Employee Management Portal — Built a Django web application with CRUD operations, SQL database integration and REST-style endpoints.
+• Task Management API — Developed Python APIs, database queries and Git-based version control workflow.
+
+EXPERIENCE
+Software Development Intern — Worked on Python backend modules, SQL queries, API testing and bug fixing.
